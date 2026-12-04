@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="theme-color" content="#4e1828" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Beyaz Gül" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Beyaz Gül Buketi</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <canvas id="bouquet-canvas" aria-label="Animasyonlu beyaz gül buketi"></canvas>
+
+    <div class="bottom-ui">
+      <div id="note-card" class="note-card" aria-live="polite">
+        <p id="note-recipient" class="note-recipient"></p>
+        <h1 id="note-text" class="note-text"></h1>
+      </div>
+
+      <div id="controls" class="controls">
+        <button id="btn-replay" class="ctrl-btn" type="button" title="Animasyonu baştan oynat">
+          ↻ Tekrar Oynat
+        </button>
+        <button id="btn-edit" class="ctrl-btn" type="button" title="İsim ve notu özelleştir">
+          ✎ Not Ekle
+        </button>
+        <button id="btn-sound" class="ctrl-btn" type="button" title="Yumuşak müzik kutusu sesini aç/kapat">
+          ♪ Ses: Kapalı
+        </button>
+        <button id="btn-clean" class="ctrl-btn" type="button" title="Video çekimi için arayüzü gizle (H)">
+          ◎ Temiz Mod
+        </button>
+        <button id="btn-install" class="ctrl-btn hidden" type="button" title="Telefonuna uygulama olarak kur">
+          📲 Telefona Kur
+        </button>
+      </div>
+    </div>
+
+    <button id="btn-show-ui" class="show-ui-btn hidden" type="button" title="Kontrolleri göster">
+      Kontrolleri Göster
+    </button>
+
+    <dialog id="ios-install-dialog" class="edit-dialog">
+      <div class="edit-form">
+        <h2>Telefona Uygulama Gibi Kur</h2>
+        <p class="ios-guide-text">
+          Bu sayfayı telefonunun ana ekranına ekleyerek tam ekran ve internetsiz uygulama gibi açabilirsin:
+        </p>
+        <ol class="ios-steps">
+          <li><strong>iPhone (Safari):</strong> Alt menüdeki <strong>Paylaş</strong> simgesine dokun ve <strong>"Ana Ekrana Ekle"</strong> seçeneğini seç.</li>
+          <li><strong>Android (Chrome):</strong> Sağ üstteki <strong>⋮</strong> menüsünden <strong>"Uygulamayı yükle"</strong> veya <strong>"Ana ekrana ekle"</strong> seçeneğine dokun.</li>
+        </ol>
+        <div class="dialog-actions">
+          <span></span>
+          <button id="btn-close-ios" type="button" class="ctrl-btn primary">Tamam</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="edit-dialog" class="edit-dialog">
+      <form id="edit-form" method="dialog" class="edit-form">
+        <h2>Buket Notunu Özelleştir</h2>
+        <label>
+          <span>Kime (isteğe bağlı)</span>
+          <input id="input-recipient" type="text" maxlength="40" placeholder="Örn: Sevgilim," />
+        </label>
+        <label>
+          <span>Mesajın (isteğe bağlı)</span>
+          <input
+            id="input-note"
+            type="text"
+            maxlength="90"
+            placeholder="İstersen bir not ekle..."
+          />
+        </label>
+        <div class="dialog-actions">
+          <button id="btn-copy-link" type="button" class="ctrl-btn">Paylaşım Linkini Kopyala</button>
+          <div class="dialog-right">
+            <button id="btn-cancel" type="button" class="ctrl-btn">İptal</button>
+            <button type="submit" class="ctrl-btn primary">Kaydet</button>
+          </div>
+        </div>
+        <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+      </form>
+    </dialog>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

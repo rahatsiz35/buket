@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#a34b62" />
+      <stop offset="55%" stop-color="#6e2439" />
+      <stop offset="100%" stop-color="#3d101d" />
+    </radialGradient>
+    <radialGradient id="petal" cx="50%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#e8ccc6" />
+      <stop offset="50%" stop-color="#faf0ea" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <g transform="translate(256 266)">
+    <!-- Stems & leaves -->
+    <path d="M0 10 L0 148 M-14 25 L-6 146 M14 25 L6 146" stroke="#5b8c52" stroke-width="11" stroke-linecap="round" fill="none" />
+    <path d="M-4 32 Q-72 -12 -96 -52 Q-42 -42 -4 14 Z" fill="#639659" />
+    <path d="M4 32 Q72 -12 96 -52 Q42 -42 4 14 Z" fill="#639659" />
+    <!-- Pink ribbon -->
+    <path d="M-8 72 C-42 44 -66 64 -58 84 C-50 100 -18 92 -8 82 Z" fill="#f5cac6" />
+    <path d="M8 72 C42 44 66 64 58 84 C50 100 18 92 8 82 Z" fill="#f5cac6" />
+    <path d="M-6 82 L-30 132 L-16 122 L-6 134 Z" fill="#e6b0ab" />
+    <path d="M6 82 L30 132 L16 122 L6 134 Z" fill="#e6b0ab" />
+    <rect x="-14" y="68" width="28" height="18" rx="7" fill="#fbe0dc" />
+    <!-- White rose bloom -->
+    <g transform="translate(0 -66)">
+      <circle cx="0" cy="0" r="88" fill="url(#petal)" />
+      <circle cx="-38" cy="-24" r="54" fill="url(#petal)" />
+      <circle cx="38" cy="-24" r="54" fill="url(#petal)" />
+      <circle cx="-42" cy="24" r="50" fill="url(#petal)" />
+      <circle cx="42" cy="24" r="50" fill="url(#petal)" />
+      <circle cx="0" cy="-42" r="52" fill="url(#petal)" />
+      <circle cx="0" cy="36" r="50" fill="url(#petal)" />
+      <circle cx="0" cy="-4" r="44" fill="#fdf3ee" />
+      <path d="M0 -4 C12 -14 20 2 8 12 C-8 24 -26 6 -14 -14 C-2 -32 28 -22 28 4" fill="none" stroke="#d5a69f" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>
